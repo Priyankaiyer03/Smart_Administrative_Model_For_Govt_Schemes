@@ -1,0 +1,925 @@
+2024-04-13T12:40:26.246+05:30  INFO 15220 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Starting GovtSchemesApplication using Java 21.0.2 with PID 15220 (D:\BCA 2024\Schemes\schemes-api-angular-java\target\classes started by DELL in D:\BCA 2024\Schemes\schemes-api-angular-java)
+2024-04-13T12:40:26.271+05:30 DEBUG 15220 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Running with Spring Boot v3.1.4, Spring v6.0.12
+2024-04-13T12:40:26.274+05:30  INFO 15220 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : No active profile set, falling back to 1 default profile: "default"
+2024-04-13T12:40:26.413+05:30  INFO 15220 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-04-13T12:40:26.414+05:30  INFO 15220 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-04-13T12:40:28.015+05:30  INFO 15220 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-04-13T12:40:28.212+05:30  INFO 15220 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 182 ms. Found 7 JPA repository interfaces.
+2024-04-13T12:40:29.726+05:30  INFO 15220 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2024-04-13T12:40:29.765+05:30  INFO 15220 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-04-13T12:40:29.766+05:30  INFO 15220 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.13]
+2024-04-13T12:40:29.854+05:30  INFO 15220 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-04-13T12:40:29.855+05:30  INFO 15220 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3439 ms
+2024-04-13T12:40:30.325+05:30  INFO 15220 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-04-13T12:40:30.448+05:30  INFO 15220 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.9.Final
+2024-04-13T12:40:30.453+05:30  INFO 15220 --- [restartedMain] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2024-04-13T12:40:30.696+05:30  INFO 15220 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-04-13T12:40:30.990+05:30  INFO 15220 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-04-13T12:40:31.014+05:30  INFO 15220 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-04-13T12:40:31.807+05:30  INFO 15220 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7725f55f
+2024-04-13T12:40:31.810+05:30  INFO 15220 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-04-13T12:40:32.809+05:30  INFO 15220 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-04-13T12:40:34.253+05:30  INFO 15220 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-04-13T12:40:34.571+05:30  WARN 15220 --- [restartedMain] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "alter table application modify column documents tinyblob" via JDBC [Data truncation: Data too long for column 'documents' at row 1]
+
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "alter table application modify column documents tinyblob" via JDBC [Data truncation: Data too long for column 'documents' at row 1]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:92) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:574) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:514) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:333) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:232) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:117) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:284) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:143) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:140) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:293) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:444) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1455) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1766) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:598) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:520) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1158) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:932) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:608) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:737) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1309) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1298) ~[spring-boot-3.1.4.jar:3.1.4]
+	at com.govtschemes.GovtSchemesApplication.main(GovtSchemesApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.1.4.jar:3.1.4]
+Caused by: com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Data too long for column 'documents' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:104) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.StatementImpl.executeInternal(StatementImpl.java:763) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.StatementImpl.execute(StatementImpl.java:648) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:94) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-5.0.1.jar:na]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:78) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	... 41 common frames omitted
+
+2024-04-13T12:40:34.737+05:30  INFO 15220 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-04-13T12:40:36.610+05:30  INFO 15220 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2024-04-13T12:40:36.961+05:30  WARN 15220 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-04-13T12:40:37.673+05:30  INFO 15220 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2024-04-13T12:40:37.729+05:30  INFO 15220 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2024-04-13T12:40:37.746+05:30  INFO 15220 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Started GovtSchemesApplication in 12.474 seconds (process running for 13.868)
+2024-04-13T12:40:51.146+05:30  INFO 15220 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-04-13T12:40:51.148+05:30  INFO 15220 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-04-13T12:40:51.152+05:30  INFO 15220 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2024-04-13T12:40:51.256+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T12:40:51.256+05:30  INFO 15220 --- [http-nio-8080-exec-3] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T12:40:51.258+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T12:40:51.258+05:30  INFO 15220 --- [http-nio-8080-exec-3] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T12:46:32.896+05:30  INFO 15220 --- [http-nio-8080-exec-5] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T12:46:32.896+05:30  INFO 15220 --- [http-nio-8080-exec-6] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T12:46:32.897+05:30  INFO 15220 --- [http-nio-8080-exec-5] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T12:46:32.897+05:30  INFO 15220 --- [http-nio-8080-exec-6] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T12:46:51.346+05:30  INFO 15220 --- [http-nio-8080-exec-7] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T12:46:51.346+05:30  INFO 15220 --- [http-nio-8080-exec-8] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T12:46:51.347+05:30  INFO 15220 --- [http-nio-8080-exec-7] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T12:46:51.347+05:30  INFO 15220 --- [http-nio-8080-exec-8] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T12:48:13.633+05:30  INFO 15220 --- [http-nio-8080-exec-3] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T12:48:13.635+05:30  INFO 15220 --- [http-nio-8080-exec-3] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T12:48:13.636+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T12:48:13.636+05:30  INFO 15220 --- [http-nio-8080-exec-1] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T12:48:30.765+05:30  INFO 15220 --- [http-nio-8080-exec-5] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T12:48:30.765+05:30  INFO 15220 --- [http-nio-8080-exec-6] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T12:48:30.766+05:30  INFO 15220 --- [http-nio-8080-exec-5] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T12:48:30.766+05:30  INFO 15220 --- [http-nio-8080-exec-6] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T12:48:36.558+05:30  INFO 15220 --- [http-nio-8080-exec-9] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T12:48:36.558+05:30  INFO 15220 --- [http-nio-8080-exec-10] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T12:48:36.558+05:30  INFO 15220 --- [http-nio-8080-exec-9] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T12:48:36.558+05:30  INFO 15220 --- [http-nio-8080-exec-10] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T12:48:40.375+05:30  INFO 15220 --- [http-nio-8080-exec-3] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T12:48:40.375+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T12:48:40.376+05:30  INFO 15220 --- [http-nio-8080-exec-3] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T12:48:40.376+05:30  INFO 15220 --- [http-nio-8080-exec-1] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T12:48:50.201+05:30  INFO 15220 --- [http-nio-8080-exec-6] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T12:48:50.201+05:30  INFO 15220 --- [http-nio-8080-exec-5] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T12:48:50.201+05:30  INFO 15220 --- [http-nio-8080-exec-6] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T12:48:50.202+05:30  INFO 15220 --- [http-nio-8080-exec-5] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T12:57:32.301+05:30  INFO 15220 --- [http-nio-8080-exec-10] com.govtschemes.service.MemberService    : Authenticating member with id: 1
+2024-04-13T12:57:32.302+05:30  INFO 15220 --- [http-nio-8080-exec-10] com.govtschemes.service.MemberService    : Authenticating member with id: 1
+2024-04-13T12:57:32.382+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.g.controller.MemberController          : Retrieving member with id: 1
+2024-04-13T12:57:32.382+05:30  INFO 15220 --- [http-nio-8080-exec-1] com.govtschemes.service.MemberService    : Getting member with id: 1
+2024-04-13T12:57:42.782+05:30  INFO 15220 --- [http-nio-8080-exec-2] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2024-04-13T12:57:42.783+05:30  INFO 15220 --- [http-nio-8080-exec-2] com.govtschemes.service.SchemeService    : Getting all schemes
+2024-04-13T13:00:08.717+05:30  INFO 15220 --- [http-nio-8080-exec-5] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2024-04-13T13:00:08.718+05:30  INFO 15220 --- [http-nio-8080-exec-5] com.govtschemes.service.SchemeService    : Getting all schemes
+2024-04-13T13:09:54.035+05:30  INFO 15220 --- [http-nio-8080-exec-8] c.g.controller.MemberController          : Retrieving member with id: 1
+2024-04-13T13:09:54.035+05:30  INFO 15220 --- [http-nio-8080-exec-8] com.govtschemes.service.MemberService    : Getting member with id: 1
+2024-04-13T13:09:54.052+05:30  INFO 15220 --- [http-nio-8080-exec-9] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2024-04-13T13:09:54.053+05:30  INFO 15220 --- [http-nio-8080-exec-9] com.govtschemes.service.SchemeService    : Getting all schemes
+2024-04-13T13:10:09.426+05:30  INFO 15220 --- [http-nio-8080-exec-3] c.g.controller.MemberController          : Retrieving member with id: 1
+2024-04-13T13:10:09.426+05:30  INFO 15220 --- [http-nio-8080-exec-3] com.govtschemes.service.MemberService    : Getting member with id: 1
+2024-04-13T13:10:09.431+05:30  INFO 15220 --- [http-nio-8080-exec-2] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2024-04-13T13:10:09.431+05:30  INFO 15220 --- [http-nio-8080-exec-2] com.govtschemes.service.SchemeService    : Getting all schemes
+2024-04-13T13:11:59.298+05:30  INFO 15220 --- [http-nio-8080-exec-5] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 1
+2024-04-13T13:11:59.298+05:30  INFO 15220 --- [http-nio-8080-exec-5] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 1
+2024-04-13T13:11:59.314+05:30 DEBUG 15220 --- [http-nio-8080-exec-5] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@4c0ff747
+2024-04-13T13:12:27.830+05:30  INFO 15220 --- [http-nio-8080-exec-7] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2024-04-13T13:12:27.830+05:30  INFO 15220 --- [http-nio-8080-exec-7] com.govtschemes.service.SchemeService    : Getting all schemes
+2024-04-13T13:12:28.424+05:30  INFO 15220 --- [http-nio-8080-exec-8] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 1
+2024-04-13T13:12:28.424+05:30  INFO 15220 --- [http-nio-8080-exec-8] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 1
+2024-04-13T13:12:28.431+05:30 DEBUG 15220 --- [http-nio-8080-exec-8] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@31d7350f
+2024-04-13T13:15:22.078+05:30  INFO 15220 --- [http-nio-8080-exec-10] c.g.controller.MemberController          : Retrieving member with id: 1
+2024-04-13T13:15:22.078+05:30  INFO 15220 --- [http-nio-8080-exec-10] com.govtschemes.service.MemberService    : Getting member with id: 1
+2024-04-13T13:15:22.102+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 1
+2024-04-13T13:15:22.102+05:30  INFO 15220 --- [http-nio-8080-exec-1] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 1
+2024-04-13T13:15:22.111+05:30 DEBUG 15220 --- [http-nio-8080-exec-1] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@4b7ed1ac
+2024-04-13T13:21:41.340+05:30  INFO 15220 --- [http-nio-8080-exec-6] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2024-04-13T13:21:41.341+05:30  INFO 15220 --- [http-nio-8080-exec-6] com.govtschemes.service.SchemeService    : Getting all schemes
+2024-04-13T13:21:44.148+05:30  INFO 15220 --- [http-nio-8080-exec-4] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 1
+2024-04-13T13:21:44.148+05:30  INFO 15220 --- [http-nio-8080-exec-4] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 1
+2024-04-13T13:21:44.156+05:30 DEBUG 15220 --- [http-nio-8080-exec-4] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@2a060064
+2024-04-13T13:21:54.274+05:30  INFO 15220 --- [http-nio-8080-exec-5] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2024-04-13T13:21:54.276+05:30  INFO 15220 --- [http-nio-8080-exec-5] com.govtschemes.service.SchemeService    : Getting all schemes
+2024-04-13T13:22:01.302+05:30  INFO 15220 --- [http-nio-8080-exec-7] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 1
+2024-04-13T13:22:01.302+05:30  INFO 15220 --- [http-nio-8080-exec-7] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 1
+2024-04-13T13:22:01.313+05:30 DEBUG 15220 --- [http-nio-8080-exec-7] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@3e09db69
+2024-04-13T13:22:02.133+05:30  INFO 15220 --- [http-nio-8080-exec-8] c.g.controller.ApplicationController     : Retrieving all applications for member with ID 1
+2024-04-13T13:22:02.134+05:30  INFO 15220 --- [http-nio-8080-exec-8] c.g.service.ApplicationService           : Fetching all applications by member with id: 1
+2024-04-13T13:22:16.911+05:30  INFO 15220 --- [http-nio-8080-exec-9] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 1
+2024-04-13T13:22:16.912+05:30  INFO 15220 --- [http-nio-8080-exec-9] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 1
+2024-04-13T13:22:16.924+05:30 DEBUG 15220 --- [http-nio-8080-exec-9] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@7fae0fc0
+2024-04-13T13:22:17.660+05:30  INFO 15220 --- [http-nio-8080-exec-10] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2024-04-13T13:22:17.661+05:30  INFO 15220 --- [http-nio-8080-exec-10] com.govtschemes.service.SchemeService    : Getting all schemes
+2024-04-13T13:22:18.984+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.g.controller.ApplicationController     : Retrieving all applications for member with ID 1
+2024-04-13T13:22:18.985+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.g.service.ApplicationService           : Fetching all applications by member with id: 1
+2024-04-13T13:26:23.770+05:30  INFO 15220 --- [http-nio-8080-exec-2] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T13:26:23.771+05:30  INFO 15220 --- [http-nio-8080-exec-2] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T13:26:23.771+05:30  INFO 15220 --- [http-nio-8080-exec-6] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T13:26:23.772+05:30  INFO 15220 --- [http-nio-8080-exec-6] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T13:28:30.880+05:30  INFO 15220 --- [http-nio-8080-exec-7] c.g.controller.UserTypeController        : Retrieving all user types
+2024-04-13T13:28:30.881+05:30  INFO 15220 --- [http-nio-8080-exec-7] c.govtschemes.service.UserTypeService    : Getting all user types
+2024-04-13T13:28:30.887+05:30  INFO 15220 --- [http-nio-8080-exec-8] c.g.controller.CasteController           : Retrieving all castes
+2024-04-13T13:28:30.888+05:30  INFO 15220 --- [http-nio-8080-exec-8] com.govtschemes.service.CasteService     : Fetching all castes
+2024-04-13T13:28:45.460+05:30  INFO 15220 --- [http-nio-8080-exec-10] com.govtschemes.service.MemberService    : Authenticating member with id: 1
+2024-04-13T13:28:45.461+05:30  INFO 15220 --- [http-nio-8080-exec-10] com.govtschemes.service.MemberService    : Authenticating member with id: 1
+2024-04-13T13:28:45.489+05:30  INFO 15220 --- [http-nio-8080-exec-1] c.g.controller.MemberController          : Retrieving member with id: 1
+2024-04-13T13:28:45.490+05:30  INFO 15220 --- [http-nio-8080-exec-1] com.govtschemes.service.MemberService    : Getting member with id: 1
+2024-04-13T13:29:22.380+05:30  INFO 15220 --- [http-nio-8080-exec-3] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 1
+2024-04-13T13:29:22.381+05:30  INFO 15220 --- [http-nio-8080-exec-3] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 1
+2024-04-13T13:29:22.391+05:30 DEBUG 15220 --- [http-nio-8080-exec-3] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@6bfdd0dc
+2024-04-13T13:39:53.427+05:30  WARN 15220 --- [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m27s783ms961µs800ns).
+2024-04-13T13:46:07.094+05:30  INFO 15220 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-04-13T13:46:07.110+05:30  INFO 15220 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-04-13T13:46:07.122+05:30  INFO 15220 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-15T17:10:22.438+05:30  INFO 45920 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Starting GovtSchemesApplication using Java 21.0.8 with PID 45920 (C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java\target\classes started by HP in C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java)
+2025-08-15T17:10:22.440+05:30 DEBUG 45920 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Running with Spring Boot v3.1.4, Spring v6.0.12
+2025-08-15T17:10:22.441+05:30  INFO 45920 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T17:10:22.520+05:30  INFO 45920 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-15T17:10:22.520+05:30  INFO 45920 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-15T17:10:23.385+05:30  INFO 45920 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-15T17:10:23.489+05:30  INFO 45920 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 94 ms. Found 7 JPA repository interfaces.
+2025-08-15T17:10:24.349+05:30  INFO 45920 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-15T17:10:24.365+05:30  INFO 45920 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T17:10:24.365+05:30  INFO 45920 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.13]
+2025-08-15T17:10:24.455+05:30  INFO 45920 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T17:10:24.456+05:30  INFO 45920 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1934 ms
+2025-08-15T17:10:24.816+05:30  INFO 45920 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-15T17:10:24.929+05:30  INFO 45920 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.9.Final
+2025-08-15T17:10:24.932+05:30  INFO 45920 --- [restartedMain] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2025-08-15T17:10:25.170+05:30  INFO 45920 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T17:10:25.373+05:30  INFO 45920 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-15T17:10:25.399+05:30  INFO 45920 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-15T17:10:26.534+05:30 ERROR 45920 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Exception during pool initialization.
+
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:175) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:446) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:239) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:188) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112) ~[HikariCP-5.0.1.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:316) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:152) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:34) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:119) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:264) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:239) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:216) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:231) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:199) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:169) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1380) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1451) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1766) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:598) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:520) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1158) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:932) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:608) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:737) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1309) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1298) ~[spring-boot-3.1.4.jar:3.1.4]
+	at com.govtschemes.GovtSchemesApplication.main(GovtSchemesApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.1.4.jar:3.1.4]
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:62) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:105) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:150) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:166) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:89) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:121) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:945) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	... 50 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:63) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	... 53 common frames omitted
+
+2025-08-15T17:10:26.549+05:30  WARN 45920 --- [restartedMain] o.h.e.j.e.i.JdbcEnvironmentInitiator     : HHH000342: Could not obtain connection to query metadata
+
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:175) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:446) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:239) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:188) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112) ~[HikariCP-5.0.1.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:316) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:152) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:34) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:119) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:264) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:239) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:216) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:231) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:199) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:169) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1380) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1451) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1766) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:598) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:520) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1158) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:932) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:608) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:737) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1309) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1298) ~[spring-boot-3.1.4.jar:3.1.4]
+	at com.govtschemes.GovtSchemesApplication.main(GovtSchemesApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.1.4.jar:3.1.4]
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:62) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:105) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:150) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:166) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:89) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:121) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:945) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	... 50 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:63) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	... 53 common frames omitted
+
+2025-08-15T17:10:26.929+05:30  INFO 45920 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T17:10:27.656+05:30  INFO 45920 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-15T17:10:27.685+05:30  INFO 45920 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-15T17:10:28.715+05:30 ERROR 45920 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Exception during pool initialization.
+
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:175) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:446) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:239) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:188) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112) ~[HikariCP-5.0.1.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:316) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:46) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:39) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.exec.ImprovedExtractionContextImpl.getJdbcConnection(ImprovedExtractionContextImpl.java:63) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.exec.ImprovedExtractionContextImpl.getJdbcDatabaseMetaData(ImprovedExtractionContextImpl.java:70) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.extract.internal.InformationExtractorJdbcDatabaseMetaDataImpl.processTableResultSet(InformationExtractorJdbcDatabaseMetaDataImpl.java:64) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.extract.internal.AbstractInformationExtractorImpl.getTables(AbstractInformationExtractorImpl.java:570) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.extract.internal.DatabaseInformationImpl.getTablesInformation(DatabaseInformationImpl.java:122) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:72) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:232) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:117) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:284) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:143) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:140) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:293) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:444) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1455) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1766) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:598) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:520) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1158) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:932) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:608) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:737) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1309) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1298) ~[spring-boot-3.1.4.jar:3.1.4]
+	at com.govtschemes.GovtSchemesApplication.main(GovtSchemesApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.1.4.jar:3.1.4]
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:62) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:105) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:150) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:166) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:89) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:121) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:945) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	... 57 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:63) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	... 60 common frames omitted
+
+2025-08-15T17:10:28.725+05:30  WARN 45920 --- [restartedMain] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 08S01
+2025-08-15T17:10:28.725+05:30 ERROR 45920 --- [restartedMain] o.h.engine.jdbc.spi.SqlExceptionHelper   : Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-08-15T17:10:28.737+05:30 ERROR 45920 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+2025-08-15T17:10:28.738+05:30  WARN 45920 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+2025-08-15T17:10:28.740+05:30  INFO 45920 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-08-15T17:10:28.753+05:30  INFO 45920 --- [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-15T17:10:28.776+05:30 ERROR 45920 --- [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1770) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:598) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:520) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:325) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:323) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.getBean(AbstractApplicationContext.java:1158) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:932) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:608) ~[spring-context-6.0.12.jar:6.0.12]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:737) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:315) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1309) ~[spring-boot-3.1.4.jar:3.1.4]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1298) ~[spring-boot-3.1.4.jar:3.1.4]
+	at com.govtschemes.GovtSchemesApplication.main(GovtSchemesApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.1.4.jar:3.1.4]
+Caused by: jakarta.persistence.PersistenceException: [PersistenceUnit: default] Unable to build Hibernate SessionFactory; nested exception is org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:421) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:352) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-6.0.12.jar:6.0.12]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1766) ~[spring-beans-6.0.12.jar:6.0.12]
+	... 19 common frames omitted
+Caused by: org.hibernate.exception.JDBCConnectionException: Unable to open JDBC Connection for DDL execution [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:98) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:56) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:74) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:39) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.exec.ImprovedExtractionContextImpl.getJdbcConnection(ImprovedExtractionContextImpl.java:63) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.exec.ImprovedExtractionContextImpl.getJdbcDatabaseMetaData(ImprovedExtractionContextImpl.java:70) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.extract.internal.InformationExtractorJdbcDatabaseMetaDataImpl.processTableResultSet(InformationExtractorJdbcDatabaseMetaDataImpl.java:64) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.extract.internal.AbstractInformationExtractorImpl.getTables(AbstractInformationExtractorImpl.java:570) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.extract.internal.DatabaseInformationImpl.getTablesInformation(DatabaseInformationImpl.java:122) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:72) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:232) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:117) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:284) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$5(SchemaManagementToolCoordinator.java:143) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:140) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:37) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:35) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:293) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:444) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1455) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:376) ~[spring-orm-6.0.12.jar:6.0.12]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409) ~[spring-orm-6.0.12.jar:6.0.12]
+	... 23 common frames omitted
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:175) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:825) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:446) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:239) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:188) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:201) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:470) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:100) ~[HikariCP-5.0.1.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:112) ~[HikariCP-5.0.1.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:316) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl.getIsolatedConnection(DdlTransactionIsolatorNonJtaImpl.java:46) ~[hibernate-core-6.2.9.Final.jar:6.2.9.Final]
+	... 44 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:62) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:105) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:150) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:166) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:89) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:121) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:945) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	... 57 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:751) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:63) ~[mysql-connector-j-8.0.33.jar:8.0.33]
+	... 60 common frames omitted
+
+2025-08-15T17:47:58.136+05:30  INFO 48024 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Starting GovtSchemesApplication using Java 21.0.8 with PID 48024 (C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java\target\classes started by HP in C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java)
+2025-08-15T17:47:58.139+05:30 DEBUG 48024 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Running with Spring Boot v3.1.4, Spring v6.0.12
+2025-08-15T17:47:58.140+05:30  INFO 48024 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T17:47:58.220+05:30  INFO 48024 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-15T17:47:58.220+05:30  INFO 48024 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-15T17:47:59.338+05:30  INFO 48024 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-15T17:47:59.461+05:30  INFO 48024 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 109 ms. Found 7 JPA repository interfaces.
+2025-08-15T17:48:00.427+05:30  INFO 48024 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-15T17:48:00.443+05:30  INFO 48024 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T17:48:00.443+05:30  INFO 48024 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.13]
+2025-08-15T17:48:00.522+05:30  INFO 48024 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T17:48:00.523+05:30  INFO 48024 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2301 ms
+2025-08-15T17:48:00.779+05:30  INFO 48024 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-15T17:48:00.874+05:30  INFO 48024 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.9.Final
+2025-08-15T17:48:00.878+05:30  INFO 48024 --- [restartedMain] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2025-08-15T17:48:01.127+05:30  INFO 48024 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T17:48:01.339+05:30  INFO 48024 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-15T17:48:01.370+05:30  INFO 48024 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-15T17:48:01.967+05:30  INFO 48024 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@685d4fa3
+2025-08-15T17:48:01.969+05:30  INFO 48024 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-15T17:48:02.414+05:30  INFO 48024 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T17:48:03.433+05:30  INFO 48024 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-15T17:48:03.576+05:30  INFO 48024 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-15T17:48:04.118+05:30  INFO 48024 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-15T17:48:04.243+05:30  WARN 48024 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-15T17:48:04.677+05:30  INFO 48024 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-15T17:48:04.698+05:30  WARN 48024 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-08-15T17:48:04.701+05:30  INFO 48024 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-15T17:48:04.704+05:30  INFO 48024 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-15T17:48:04.718+05:30  INFO 48024 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-15T17:48:04.721+05:30  INFO 48024 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-08-15T17:48:04.738+05:30  INFO 48024 --- [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-15T17:48:04.783+05:30 ERROR 48024 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-08-15T17:48:57.897+05:30  INFO 35476 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Starting GovtSchemesApplication using Java 21.0.8 with PID 35476 (C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java\target\classes started by HP in C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java)
+2025-08-15T17:48:57.899+05:30 DEBUG 35476 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Running with Spring Boot v3.1.4, Spring v6.0.12
+2025-08-15T17:48:57.901+05:30  INFO 35476 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T17:48:57.968+05:30  INFO 35476 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-15T17:48:57.969+05:30  INFO 35476 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-15T17:48:58.658+05:30  INFO 35476 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-15T17:48:58.760+05:30  INFO 35476 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 93 ms. Found 7 JPA repository interfaces.
+2025-08-15T17:48:59.537+05:30  INFO 35476 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-15T17:48:59.552+05:30  INFO 35476 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T17:48:59.553+05:30  INFO 35476 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.13]
+2025-08-15T17:48:59.625+05:30  INFO 35476 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T17:48:59.625+05:30  INFO 35476 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1656 ms
+2025-08-15T17:48:59.905+05:30  INFO 35476 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-15T17:48:59.965+05:30  INFO 35476 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.9.Final
+2025-08-15T17:48:59.967+05:30  INFO 35476 --- [restartedMain] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2025-08-15T17:49:00.105+05:30  INFO 35476 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T17:49:00.245+05:30  INFO 35476 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-15T17:49:00.261+05:30  INFO 35476 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-15T17:49:00.611+05:30  INFO 35476 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@79677bb2
+2025-08-15T17:49:00.614+05:30  INFO 35476 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-15T17:49:00.932+05:30  INFO 35476 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T17:49:01.604+05:30  INFO 35476 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-15T17:49:01.693+05:30  INFO 35476 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-15T17:49:02.192+05:30  INFO 35476 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-15T17:49:02.306+05:30  WARN 35476 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-15T17:49:02.640+05:30  INFO 35476 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-15T17:49:02.662+05:30  WARN 35476 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-08-15T17:49:02.665+05:30  INFO 35476 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-15T17:49:02.669+05:30  INFO 35476 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-15T17:49:02.678+05:30  INFO 35476 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-15T17:49:02.682+05:30  INFO 35476 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-08-15T17:49:02.699+05:30  INFO 35476 --- [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-15T17:49:02.722+05:30 ERROR 35476 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-08-15T18:03:11.221+05:30  INFO 22776 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Starting GovtSchemesApplication using Java 21.0.8 with PID 22776 (C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java\target\classes started by HP in C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java)
+2025-08-15T18:03:11.224+05:30 DEBUG 22776 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Running with Spring Boot v3.1.4, Spring v6.0.12
+2025-08-15T18:03:11.225+05:30  INFO 22776 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T18:03:11.291+05:30  INFO 22776 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-15T18:03:11.292+05:30  INFO 22776 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-15T18:03:11.964+05:30  INFO 22776 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-15T18:03:12.052+05:30  INFO 22776 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 81 ms. Found 7 JPA repository interfaces.
+2025-08-15T18:03:12.776+05:30  INFO 22776 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-15T18:03:12.787+05:30  INFO 22776 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T18:03:12.789+05:30  INFO 22776 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.13]
+2025-08-15T18:03:12.845+05:30  INFO 22776 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T18:03:12.845+05:30  INFO 22776 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1553 ms
+2025-08-15T18:03:13.035+05:30  INFO 22776 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-15T18:03:13.091+05:30  INFO 22776 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.9.Final
+2025-08-15T18:03:13.093+05:30  INFO 22776 --- [restartedMain] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2025-08-15T18:03:13.212+05:30  INFO 22776 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T18:03:13.355+05:30  INFO 22776 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-15T18:03:13.373+05:30  INFO 22776 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-15T18:03:13.723+05:30  INFO 22776 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@61ae14b6
+2025-08-15T18:03:13.725+05:30  INFO 22776 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-15T18:03:14.044+05:30  INFO 22776 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T18:03:14.665+05:30  INFO 22776 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-15T18:03:14.749+05:30  INFO 22776 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-15T18:03:15.318+05:30  INFO 22776 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-15T18:03:15.424+05:30  WARN 22776 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-15T18:03:15.787+05:30  INFO 22776 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-15T18:03:15.831+05:30  INFO 22776 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-08-15T18:03:15.842+05:30  INFO 22776 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Started GovtSchemesApplication in 5.135 seconds (process running for 5.738)
+2025-08-15T18:05:01.648+05:30  INFO 22776 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-15T18:05:01.651+05:30  INFO 22776 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-15T18:05:01.653+05:30  INFO 22776 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-15T18:05:01.805+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.AdminController           : Admin login requested for admin ID: 1100
+2025-08-15T18:05:01.914+05:30  WARN 22776 --- [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.lang.RuntimeException: Invalid Password]
+2025-08-15T18:05:09.980+05:30  INFO 22776 --- [http-nio-8080-exec-3] c.g.controller.AdminController           : Admin login requested for admin ID: 1100
+2025-08-15T18:05:09.992+05:30  WARN 22776 --- [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.lang.RuntimeException: Invalid Password]
+2025-08-15T18:09:19.576+05:30  INFO 22776 --- [http-nio-8080-exec-4] c.g.controller.AdminController           : Admin login requested for admin ID: 1100
+2025-08-15T18:09:19.582+05:30  INFO 22776 --- [http-nio-8080-exec-4] c.g.controller.AdminController           : Admin login successful for admin ID: 1100
+2025-08-15T18:09:29.141+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:29.141+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.MemberController          : Retrieving all members.
+2025-08-15T18:09:29.141+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:29.141+05:30  INFO 22776 --- [http-nio-8080-exec-8] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:29.142+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:09:29.142+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.MemberService    : Getting all members
+2025-08-15T18:09:30.999+05:30  INFO 22776 --- [http-nio-8080-exec-3] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:30.999+05:30  INFO 22776 --- [http-nio-8080-exec-4] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:31.000+05:30  INFO 22776 --- [http-nio-8080-exec-3] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:09:31.000+05:30  INFO 22776 --- [http-nio-8080-exec-4] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:31.000+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:09:31.000+05:30  INFO 22776 --- [http-nio-8080-exec-1] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:09:31.771+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:31.772+05:30  INFO 22776 --- [http-nio-8080-exec-5] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:33.223+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:33.224+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:09:37.889+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:37.890+05:30  INFO 22776 --- [http-nio-8080-exec-7] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:39.366+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:39.366+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:39.366+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:09:39.367+05:30  INFO 22776 --- [http-nio-8080-exec-10] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:09:39.367+05:30  INFO 22776 --- [http-nio-8080-exec-9] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:39.367+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:09:41.202+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.MemberController          : Retrieving all members.
+2025-08-15T18:09:41.203+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:41.203+05:30  INFO 22776 --- [http-nio-8080-exec-1] com.govtschemes.service.MemberService    : Getting all members
+2025-08-15T18:09:41.203+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:41.203+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:41.204+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:09:43.051+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.g.controller.QueryController           : Retrieving all queries...
+2025-08-15T18:09:43.052+05:30  INFO 22776 --- [http-nio-8080-exec-7] com.govtschemes.service.QueryService     : Getting all queries
+2025-08-15T18:09:45.003+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.controller.ApplicationController     : Retrieving all applications
+2025-08-15T18:09:45.004+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.service.ApplicationService           : Fetching all applications
+2025-08-15T18:09:49.295+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:49.296+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:09:50.872+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:50.873+05:30  INFO 22776 --- [http-nio-8080-exec-8] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:52.746+05:30  INFO 22776 --- [http-nio-8080-exec-4] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:52.747+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:09:52.747+05:30  INFO 22776 --- [http-nio-8080-exec-3] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:52.747+05:30  INFO 22776 --- [http-nio-8080-exec-2] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:09:52.747+05:30  INFO 22776 --- [http-nio-8080-exec-4] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:09:52.747+05:30  INFO 22776 --- [http-nio-8080-exec-3] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:54.524+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.MemberController          : Retrieving all members.
+2025-08-15T18:09:54.524+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:54.524+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.MemberService    : Getting all members
+2025-08-15T18:09:54.524+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:09:54.524+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:54.524+05:30  INFO 22776 --- [http-nio-8080-exec-5] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:56.695+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.g.controller.QueryController           : Retrieving all queries...
+2025-08-15T18:09:56.695+05:30  INFO 22776 --- [http-nio-8080-exec-7] com.govtschemes.service.QueryService     : Getting all queries
+2025-08-15T18:09:58.729+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:09:58.730+05:30  INFO 22776 --- [http-nio-8080-exec-10] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:09:59.604+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:09:59.604+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:10:04.531+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:10:04.531+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:10:04.532+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:10:04.532+05:30  INFO 22776 --- [http-nio-8080-exec-2] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:12:11.475+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.AdminController           : Admin login requested for admin ID: 1100
+2025-08-15T18:12:11.484+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.AdminController           : Admin login successful for admin ID: 1100
+2025-08-15T18:12:16.330+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:12:16.331+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:12:39.130+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.g.controller.UserTypeController        : Creating user type: com.govtschemes.entity.UserType@4753121c
+2025-08-15T18:12:39.130+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.govtschemes.service.UserTypeService    : Creating userType com.govtschemes.entity.UserType@4753121c
+2025-08-15T18:12:39.226+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:12:39.227+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:12:44.044+05:30  INFO 22776 --- [http-nio-8080-exec-4] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:12:44.045+05:30  INFO 22776 --- [http-nio-8080-exec-4] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:12:54.870+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.CasteController           : Creating caste com.govtschemes.entity.Caste@66f3962
+2025-08-15T18:12:54.871+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.CasteService     : Creating caste: com.govtschemes.entity.Caste@66f3962
+2025-08-15T18:12:54.896+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:12:54.896+05:30  INFO 22776 --- [http-nio-8080-exec-1] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:12:57.640+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:12:57.640+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:12:57.641+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:12:57.641+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:12:57.641+05:30  INFO 22776 --- [http-nio-8080-exec-2] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:12:57.641+05:30  INFO 22776 --- [http-nio-8080-exec-9] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:14:18.601+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.SchemeController          : Received request to create scheme com.govtschemes.entity.Scheme@2c5e52fe
+2025-08-15T18:14:18.602+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.SchemeService    : Creating new scheme with title: gruhashobe
+2025-08-15T18:14:18.629+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:14:18.629+05:30  INFO 22776 --- [http-nio-8080-exec-1] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:14:47.175+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:14:47.175+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.MemberController          : Retrieving all members.
+2025-08-15T18:14:47.175+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:14:47.175+05:30  INFO 22776 --- [http-nio-8080-exec-10] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:14:47.175+05:30  INFO 22776 --- [http-nio-8080-exec-9] com.govtschemes.service.MemberService    : Getting all members
+2025-08-15T18:14:47.175+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:15:01.317+05:30  INFO 22776 --- [http-nio-8080-exec-3] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:15:01.317+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:15:01.317+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:15:01.317+05:30  INFO 22776 --- [http-nio-8080-exec-3] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:15:01.318+05:30  INFO 22776 --- [http-nio-8080-exec-1] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:15:01.318+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:15:33.390+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.ApplicationController     : Retrieving all applications
+2025-08-15T18:15:33.392+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.service.ApplicationService           : Fetching all applications
+2025-08-15T18:17:22.411+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.g.controller.QueryController           : Retrieving all queries...
+2025-08-15T18:17:22.412+05:30  INFO 22776 --- [http-nio-8080-exec-8] com.govtschemes.service.QueryService     : Getting all queries
+2025-08-15T18:17:24.247+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.g.controller.ApplicationController     : Retrieving all applications
+2025-08-15T18:17:24.247+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.g.service.ApplicationService           : Fetching all applications
+2025-08-15T18:17:30.398+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:17:30.398+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:17:30.399+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:17:30.399+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:18:52.347+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.MemberController          : Creating a new member: com.govtschemes.entity.Member@547e9a59
+2025-08-15T18:18:52.348+05:30  INFO 22776 --- [http-nio-8080-exec-9] com.govtschemes.service.MemberService    : Creating member with name: vikas
+2025-08-15T18:20:04.495+05:30  INFO 22776 --- [http-nio-8080-exec-5] com.govtschemes.service.MemberService    : Authenticating member with id: 851
+2025-08-15T18:20:04.495+05:30  INFO 22776 --- [http-nio-8080-exec-5] com.govtschemes.service.MemberService    : Authenticating member with id: 851
+2025-08-15T18:20:04.505+05:30  WARN 22776 --- [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [java.lang.RuntimeException: Invalid password]
+2025-08-15T18:20:36.503+05:30  INFO 22776 --- [http-nio-8080-exec-3] com.govtschemes.service.MemberService    : Authenticating member with id: 851
+2025-08-15T18:20:36.503+05:30  INFO 22776 --- [http-nio-8080-exec-3] com.govtschemes.service.MemberService    : Authenticating member with id: 851
+2025-08-15T18:20:36.591+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.MemberController          : Retrieving member with id: 851
+2025-08-15T18:20:36.592+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.MemberService    : Getting member with id: 851
+2025-08-15T18:20:49.756+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:20:49.758+05:30  INFO 22776 --- [http-nio-8080-exec-1] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:20:58.969+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 851
+2025-08-15T18:20:58.970+05:30  INFO 22776 --- [http-nio-8080-exec-2] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 851
+2025-08-15T18:20:58.978+05:30 DEBUG 22776 --- [http-nio-8080-exec-2] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@15ee5859
+2025-08-15T18:21:10.232+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.g.controller.ApplicationController     : Retrieving all applications for member with ID 851
+2025-08-15T18:21:10.232+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.g.service.ApplicationService           : Fetching all applications by member with id: 851
+2025-08-15T18:21:13.314+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.controller.SchemeController          : Received request to retrieve all matching schemes for memberid 851
+2025-08-15T18:21:13.315+05:30  INFO 22776 --- [http-nio-8080-exec-10] com.govtschemes.service.SchemeService    : Getting all matching schemes for member with ID: 851
+2025-08-15T18:21:13.324+05:30 DEBUG 22776 --- [http-nio-8080-exec-10] com.govtschemes.service.SchemeService    : Member details: com.govtschemes.entity.Member@21cf3398
+2025-08-15T18:21:14.859+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:21:14.861+05:30  INFO 22776 --- [http-nio-8080-exec-9] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:30:36.216+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.g.controller.AdminController           : Admin login requested for admin ID: 1100
+2025-08-15T18:30:36.223+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.g.controller.AdminController           : Admin login successful for admin ID: 1100
+2025-08-15T18:30:42.891+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:30:42.891+05:30  INFO 22776 --- [http-nio-8080-exec-6] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:30:45.476+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:30:45.476+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:30:45.477+05:30  INFO 22776 --- [http-nio-8080-exec-2] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:30:45.477+05:30  INFO 22776 --- [http-nio-8080-exec-7] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:30:45.477+05:30  INFO 22776 --- [http-nio-8080-exec-2] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:30:45.477+05:30  INFO 22776 --- [http-nio-8080-exec-7] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:30:49.022+05:30  INFO 22776 --- [http-nio-8080-exec-4] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:30:49.022+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.controller.MemberController          : Retrieving all members.
+2025-08-15T18:30:49.023+05:30  INFO 22776 --- [http-nio-8080-exec-4] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:30:49.023+05:30  INFO 22776 --- [http-nio-8080-exec-10] com.govtschemes.service.MemberService    : Getting all members
+2025-08-15T18:30:49.023+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:30:49.023+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:30:51.210+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:30:51.210+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:31:30.336+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.g.controller.UserTypeController        : Creating user type: com.govtschemes.entity.UserType@50227b6a
+2025-08-15T18:31:30.336+05:30  INFO 22776 --- [http-nio-8080-exec-1] c.govtschemes.service.UserTypeService    : Creating userType com.govtschemes.entity.UserType@50227b6a
+2025-08-15T18:31:30.356+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:31:30.356+05:30  INFO 22776 --- [http-nio-8080-exec-9] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:31:42.103+05:30  INFO 22776 --- [http-nio-8080-exec-10] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:31:42.103+05:30  INFO 22776 --- [http-nio-8080-exec-10] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:31:43.452+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:31:43.452+05:30  INFO 22776 --- [http-nio-8080-exec-5] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:31:43.453+05:30  INFO 22776 --- [http-nio-8080-exec-8] c.g.controller.SchemeController          : Received request to retrieve all schemes
+2025-08-15T18:31:43.453+05:30  INFO 22776 --- [http-nio-8080-exec-3] c.g.controller.CasteController           : Retrieving all castes
+2025-08-15T18:31:43.453+05:30  INFO 22776 --- [http-nio-8080-exec-8] com.govtschemes.service.SchemeService    : Getting all schemes
+2025-08-15T18:31:43.453+05:30  INFO 22776 --- [http-nio-8080-exec-3] com.govtschemes.service.CasteService     : Fetching all castes
+2025-08-15T18:31:44.742+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:31:44.743+05:30  INFO 22776 --- [http-nio-8080-exec-6] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:33:00.825+05:30  INFO 22776 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-15T18:33:00.842+05:30  INFO 22776 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-15T18:33:00.850+05:30  INFO 22776 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-15T18:34:45.944+05:30  INFO 17268 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Starting GovtSchemesApplication using Java 21.0.8 with PID 17268 (C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java\target\classes started by HP in C:\Users\HP\OneDrive\Desktop\Government scheme\schemes-api-java)
+2025-08-15T18:34:45.946+05:30 DEBUG 17268 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Running with Spring Boot v3.1.4, Spring v6.0.12
+2025-08-15T18:34:45.947+05:30  INFO 17268 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-08-15T18:34:46.016+05:30  INFO 17268 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-15T18:34:46.016+05:30  INFO 17268 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-15T18:34:46.989+05:30  INFO 17268 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-15T18:34:47.142+05:30  INFO 17268 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 139 ms. Found 7 JPA repository interfaces.
+2025-08-15T18:34:48.057+05:30  INFO 17268 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-08-15T18:34:48.070+05:30  INFO 17268 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-15T18:34:48.071+05:30  INFO 17268 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.13]
+2025-08-15T18:34:48.148+05:30  INFO 17268 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-15T18:34:48.148+05:30  INFO 17268 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2131 ms
+2025-08-15T18:34:48.528+05:30  INFO 17268 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-15T18:34:48.638+05:30  INFO 17268 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.9.Final
+2025-08-15T18:34:48.642+05:30  INFO 17268 --- [restartedMain] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2025-08-15T18:34:48.907+05:30  INFO 17268 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T18:34:49.361+05:30  INFO 17268 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-15T18:34:49.400+05:30  INFO 17268 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-15T18:34:50.517+05:30  INFO 17268 --- [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@23197b2f
+2025-08-15T18:34:50.520+05:30  INFO 17268 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-15T18:34:51.048+05:30  INFO 17268 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2025-08-15T18:34:51.869+05:30  INFO 17268 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-08-15T18:34:51.965+05:30  INFO 17268 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-15T18:34:52.670+05:30  INFO 17268 --- [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-15T18:34:52.869+05:30  WARN 17268 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-15T18:34:53.381+05:30  INFO 17268 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-15T18:34:53.427+05:30  INFO 17268 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-08-15T18:34:53.440+05:30  INFO 17268 --- [restartedMain] com.govtschemes.GovtSchemesApplication   : Started GovtSchemesApplication in 8.274 seconds (process running for 9.321)
+2025-08-15T18:36:25.872+05:30  INFO 17268 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-15T18:36:25.873+05:30  INFO 17268 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-15T18:36:25.874+05:30  INFO 17268 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-08-15T18:36:26.002+05:30  INFO 17268 --- [http-nio-8080-exec-2] c.g.controller.AdminController           : Admin login requested for admin ID: 1100
+2025-08-15T18:36:26.082+05:30  INFO 17268 --- [http-nio-8080-exec-2] c.g.controller.AdminController           : Admin login successful for admin ID: 1100
+2025-08-15T18:36:30.114+05:30  INFO 17268 --- [http-nio-8080-exec-3] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:36:30.115+05:30  INFO 17268 --- [http-nio-8080-exec-3] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:36:34.295+05:30  INFO 17268 --- [http-nio-8080-exec-6] c.g.controller.UserTypeController        : Deleting user type with id 1
+2025-08-15T18:36:34.295+05:30  INFO 17268 --- [http-nio-8080-exec-6] c.govtschemes.service.UserTypeService    : Deleting userType with id 1
+2025-08-15T18:36:34.365+05:30  INFO 17268 --- [http-nio-8080-exec-7] c.g.controller.UserTypeController        : Retrieving all user types
+2025-08-15T18:36:34.366+05:30  INFO 17268 --- [http-nio-8080-exec-7] c.govtschemes.service.UserTypeService    : Getting all user types
+2025-08-15T18:37:01.064+05:30  INFO 17268 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-15T18:37:01.070+05:30  INFO 17268 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-15T18:37:01.084+05:30  INFO 17268 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

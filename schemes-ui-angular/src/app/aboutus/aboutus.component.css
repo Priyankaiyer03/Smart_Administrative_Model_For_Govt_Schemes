@@ -1,0 +1,15 @@
+.about-section {
+    margin-top: 2%;
+    margin-left: 7%;
+    width:85%;
+    padding: 50px;
+    text-align: center;
+    background-color: #474e5d;
+    color: white;
+  }
+
+  .bg{
+    background-image: url("../../assets/images/bg-3.jpg");
+    /* background-size: cover; */
+    min-height: 100vh;
+  }

@@ -1,0 +1,7 @@
+#bg {
+    min-height: 100vh;
+    background-color: beige;
+    background-image: url("../../assets/images/bg-4.jpg");
+    background-size: cover;
+   
+}   

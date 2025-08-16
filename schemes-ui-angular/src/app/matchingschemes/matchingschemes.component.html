@@ -1,0 +1,175 @@
+<div class="container mt-5">
+
+    <div class="search-hero">
+        <input class="form-control w-25 d-inline" type="text" name="search" [(ngModel)]="searchtext" autocomplete="off"
+            placeholder="Search">
+        <a class="float-end d-inline" (click)="expiredscheme('#expired')">View Expired Schemes</a>
+    </div>
+    <div class="card mt-5" *ngFor="let slist of myschemelist | filter:searchtext">
+        <div *ngIf="slist.status=='running'">
+            <div class="card-body">
+                <div class="form-group">
+                    <h3 class="card-text d-inline text-danger">{{slist.title | titlecase}}</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline text-justify">Scheme Description:</h6>
+                    <div class="text-break card-text  mx-1 d-inline">{{slist.description}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Scheme For:</h6>
+                    <div class="card-text d-inline mx-1">{{slist.userType | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Gender:</h6>
+                    <div class="card-text d-inline mx-1">{{slist.gender | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Caste:</h6>
+                    <div class="card-text d-inline mx-1">{{slist.caste | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Age Criteria:</h6>
+                    <div class="card-text d-inline mx-1">{{"Between "+ slist.startAge+ " to "+ slist.endAge}} Years
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Maritial Status:</h6>
+                    <div class="card-text d-inline mx-1">{{slist.maritalStatus | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline text-justify">Documents Required:</h6>
+                    <div class="text-break card-text  mx-1 d-inline">{{slist.documents | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline text-justify">Status:</h6>
+                    <div class="text-break card-text  mx-1 d-inline">{{slist.status | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <a class="btn btn-primary" (click)="Apply(slist.id)">Apply</a>
+                    <a class="btn btn-primary ms-2" (click)="ShowData(slist)">Ask Doubt</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5" *ngIf="show" id="expired">
+
+    <h3 class="text-center text-white">Expired Schemes</h3>
+
+    <!-- <div class="search-hero">
+        <input class="form-control w-25" type="text" name="search" [(ngModel)]="searchtext" autocomplete="off"
+            placeholder="Search">
+    </div> -->
+    <div class="card mt-5" *ngFor="let slist of myschemelist | filter:searchtext">
+        <div *ngIf="slist.status=='expired'">
+            <div class="card-body">
+                <div class="form-group">
+                    <h3 class="card-text d-inline text-danger">{{slist.title | titlecase}}</h3>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline text-justify">Scheme Description:</h6>
+                    <div class="text-break card-text  mx-1 d-inline">{{slist.description}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Scheme For:</h6>
+                    <div class="card-text d-inline mx-1">{{slist.userType | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Gender:</h6>
+                    <div class="card-text d-inline mx-1">{{slist.gender | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Caste:</h6>
+                    <div class="card-text d-inline mx-1">{{slist.caste | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Age Criteria:</h6>
+                    <div class="card-text d-inline mx-1">{{"Between "+ slist.startAge+ " to "+ slist.endAge}} Years
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline">Maritial Status:</h6>
+                    <div class="card-text d-inline mx-1">{{slist.maritalStatus | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline text-justify">Documents Required:</h6>
+                    <div class="text-break card-text  mx-1 d-inline">{{slist.documents | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <h6 class="card-title d-inline text-justify">Status:</h6>
+                    <div class="text-break card-text  mx-1 d-inline">{{slist.status | titlecase}}</div>
+                </div>
+            </div>
+            <div class="card-body">
+                <!-- <div class="form-group">
+                    <a class="btn btn-primary" (click)="Apply(slist)">Apply</a>
+                    <a class="btn btn-primary ms-2" (click)="ShowData(slist)">Ask Doubt</a>
+                </div> -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5 text-center" *ngIf="noscheme">
+    <h4 class="text-dark">No schemes available for you now, come back after some time....<a
+            [routerLink]="[('memberschemes')]">check all schemes</a></h4>
+
+</div>
+
+
+<div class="container pt-5" *ngIf="hide" #mySection>
+    <div class="col pt-5">
+        <div class="card">
+            <div class="card-body">
+                <div class="form-group">
+                    <label for="title" class="form-label">Scheme Title :</label>
+                    <input type="text" class="form-control" id="query" [(ngModel)]="model.title" disabled="true">
+                </div>
+                <div class="form-group">
+                    <label for="name" class="form-label">Post Your Query :</label>
+                    <textarea class="form-control" id="query" [(ngModel)]="model.message"
+                        placeholder="Enter You Query Here"></textarea>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="btn btn-primary float-end" (click)="SubmitQuery()">Submit Query</button>
+            </div>
+
+        </div>
+    </div>
+</div>
